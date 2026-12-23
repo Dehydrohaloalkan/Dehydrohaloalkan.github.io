@@ -6,6 +6,10 @@
 <title>Как сделать подвесную ёлку из шаров на леске | Подвес</title>
 <meta name="description" content="Инструкция по сборке парящей ёлки из 43 украшений. Как рассчитать длину лески, распечатать шаблон отверстий в масштабе 1:1 и сверить подвесы по номерам.">
 <link rel="canonical" href="https://dehydrohaloalkan.github.io/">
+<link rel="alternate" hreflang="ru" href="https://dehydrohaloalkan.github.io/">
+<link rel="alternate" hreflang="en" href="https://dehydrohaloalkan.github.io/en/">
+<link rel="alternate" hreflang="es" href="https://dehydrohaloalkan.github.io/es/">
+<link rel="alternate" hreflang="x-default" href="https://dehydrohaloalkan.github.io/en/">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Как собрать парящую ёлку из 43 украшений">
 <meta property="og:description" content="От выбора размеров до раскроя лески и печати монтажной схемы.">
@@ -47,18 +51,29 @@ th{color:#ffda99}
 article a,footer a{color:#ffda99}
 svg ellipse,svg polygon{stroke:#dbe9ff;stroke-width:.4}
 @media(max-width:720px){.intro:before{background:linear-gradient(#051024bf,#05102411),url(./ridge.jpg) center/cover}h1{font-size:36px}header strong{font-size:20px}header{height:auto}.cta{font-size:14px}}
+.preferences{display:flex;align-items:center;gap:3px;padding:3px;border-radius:20px;background:#ffffff0d;border:1px solid #ffffff30;color:#ffdfab}
+.preferences select{color:inherit;background:transparent;border:none;height:32px;width:auto;min-width:0;padding:0 4px;font:600 13px system-ui;cursor:pointer;border-radius:15px;color-scheme:dark;appearance:auto}
+.preferences select:hover,.preferences select:focus-visible{background:#ffffff18}
+.preferences option{background:#101f36;color:white}
+header{height:auto;min-height:80px}header .preferences{margin-left:auto}
+.preferences #language{width:53px}
+@media(max-width:740px){.preferences #language{width:46px}}
 </style>
 <!-- Yandex Autoplacement 20725048 -->
 <script src="https://yandex.ru/ads/system/context.js" async></script>
 <script data-page-id="20725048" src="https://yandex.ru/ads/system/ap-loader.js" async></script>
+<script src="./preferences.js"></script>
 </head>
 <body>
-<header><strong>Подвес</strong><a href="/floating-tree-studio/">3D-конструктор</a></header>
+<header><strong>Подвес</strong><div class="preferences">
+<select id="language" aria-label="Language"><option value="ru">RU</option><option value="en">EN</option><option value="es">ES</option></select>
+<select id="units" aria-label="Units"><option value="metric">cm · m</option><option value="us">in · ft</option></select>
+</div><a href="/floating-tree-studio/?lang=ru">3D-конструктор</a></header>
 <main>
 <section class="intro">
 <div><h1>Как сделать подвесную ёлку из шаров на леске</h1>
 <p>Шары висят на разной высоте и вместе образуют конус. Разберём сборку на примере ёлки из 43 украшений.</p>
-<a class="cta" href="/floating-tree-studio/">Собрать свою ёлку в 3D</a></div>
+<a class="cta" href="/floating-tree-studio/?lang=ru">Собрать свою ёлку в 3D</a></div>
 <svg viewBox="0 0 320 340" role="img" aria-label="Схема подвеса. От основания до верхушки 30 см, от верхушки до низа ёлки 70 см">
 <path stroke="#d4e4dc" stroke-width="4" d="M57 20H193"/>
 <path stroke="#a9c5ba" fill="none" d="M228 20h12m-6 0v300m-6 0h12M125 110H240" stroke-dasharray="3 3"/>
@@ -170,7 +185,7 @@ svg ellipse,svg polygon{stroke:#dbe9ff;stroke-width:.4}
 <p>Подрежьте один край стыка по пунктиру и совместите угловые метки соседних листов. Для печати на одном большом листе в комплекте есть файл SVG в масштабе 1:1.</p>
 <h2 id="assembly">4. Как сопоставить шары и отверстия?</h2>
 <p>В ведомости CSV найдите номер с шаблона. В той же строке указаны украшение, длина до ушка и полный отрезок с запасом. Подпишите отрезки по номерам. После крепления сверяйте расстояние до ушка с колонкой «От низа плиты до ушка».</p>
-<a href="/floating-tree-studio/">Рассчитать подвесы для своего набора</a>
+<a href="/floating-tree-studio/?lang=ru">Рассчитать подвесы для своего набора</a>
 </article>
 </main>
 <footer><span>Подвес · 23 декабря 2026</span><a href="https://github.com/Dehydrohaloalkan/floating-tree-studio/issues">Сообщить об ошибке</a></footer>
